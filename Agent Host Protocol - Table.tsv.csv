@@ -1,0 +1,178 @@
+Title	URL	Assignees	Status	Linked pull requests	Sub-issues progress	Priority
+AgentHost: Figure out how to enable local agent host by default	https://github.com/microsoft/vscode/issues/316540	roblourens	In Progress			p0
+AgentHost: No decorations for skills in chat input	https://github.com/microsoft/vscode/issues/317907	DonJayamanne				
+AgentHost: Can't click edit pills	https://github.com/microsoft/vscode/issues/316905	connor4312	Done	https://github.com/microsoft/vscode/pull/318053		p1
+AHP: Slash commands	https://github.com/microsoft/vscode/issues/305327	DonJayamanne			1 / 3 (33%)	p0
+AgentHost: local AH sessions don't show progress in vscode	https://github.com/microsoft/vscode/issues/316543	roblourens	Done	https://github.com/microsoft/vscode/pull/316818, https://github.com/microsoft/vscode/pull/317908		p0
+AgentHost: Tons of file requests	https://github.com/microsoft/vscode/issues/316538	connor4312, roblourens	Done	https://github.com/microsoft/vscode/pull/317611		p0
+AgentHost: ask_user question is presented as plan	https://github.com/microsoft/vscode/issues/316544	connor4312	Done	https://github.com/microsoft/vscode/pull/317650		p0
+AgentHost: Nicer display for paths	https://github.com/microsoft/vscode/issues/316541	roblourens	In Progress			p0
+AgentHost: instructions not synced to remote	https://github.com/microsoft/vscode/issues/316823	connor4312, joshspicer	Done	https://github.com/microsoft/vscode/pull/318051		p0
+AgentHost: Telemetry	https://github.com/microsoft/vscode/issues/316539	roblourens	Done			p0
+AgentHost: Missing workspace skills	https://github.com/microsoft/vscode/issues/314807	DonJayamanne	Done	https://github.com/microsoft/vscode/pull/316574		p0
+Agent Host: Worktree changes are not committed/checkpointed	https://github.com/microsoft/vscode/issues/313429	DonJayamanne	Done			
+AgentHost: Analyze the matrix of different types of agent host connections	https://github.com/microsoft/vscode/issues/314887	connor4312, roblourens	Done	https://github.com/microsoft/vscode/pull/316327		
+AgentHost: Support CLI plan mode	https://github.com/microsoft/vscode/issues/312050	connor4312	Done	https://github.com/microsoft/vscode/pull/313301		
+AgentHost: Implement proper autopilot mode	https://github.com/microsoft/vscode/issues/312162	connor4312	Done	https://github.com/microsoft/vscode/pull/313301		
+Agent host session subscriptions are never released after the chat is closed	https://github.com/microsoft/vscode/issues/311096	roblourens	Done	https://github.com/microsoft/vscode/pull/313275		
+AHP: Pending edits / cumulative changes	https://github.com/microsoft/vscode/issues/305322	connor4312	Done	https://github.com/microsoft/vscode/pull/308556		
+AHP: Agent host settings	https://github.com/microsoft/vscode/issues/305823	roblourens	Done			
+AgentHost: session config (auto-approve) doesn't show in vscode	https://github.com/microsoft/vscode/issues/311117	roblourens	Done			
+AHP: Tool `_meta` (terminal PTY etc)	https://github.com/microsoft/vscode/issues/305315	connor4312	Done			
+AHP: Subagents, agent teams	https://github.com/microsoft/vscode/issues/305755	roblourens	Done			
+AHP: Active client tools changed	https://github.com/microsoft/vscode/issues/305320	roblourens	Done			
+AHP: Client-provided tool execution	https://github.com/microsoft/vscode/issues/305319	connor4312	Done			
+AHP: Worktree / git isolation	https://github.com/microsoft/vscode/issues/305325	roblourens	Done	https://github.com/microsoft/vscode/pull/309240		
+AHP: NeedsInput status	https://github.com/microsoft/vscode/issues/305330	connor4312	Done	https://github.com/microsoft/vscode/pull/308889		
+AHP: Edit confirmations	https://github.com/microsoft/vscode/issues/305308	roblourens	Done	https://github.com/microsoft/vscode/pull/305859		
+AHP: Session rename (client-initiated)	https://github.com/microsoft/vscode/issues/305318	roblourens	Done			
+AgentHost: SSH bootstrapping	https://github.com/microsoft/vscode/issues/306196	roblourens	Done			
+AHP: Elicitations	https://github.com/microsoft/vscode/issues/305326	connor4312	Done			
+AHP: Server controls auto-approve edit options	https://github.com/microsoft/vscode/issues/305824	roblourens	Done			
+AHP: Tool call confirmation (approve/deny)	https://github.com/microsoft/vscode/issues/305317	connor4312	Done			
+AHP: Steering / queue	https://github.com/microsoft/vscode/issues/305323	connor4312	Done	https://github.com/microsoft/vscode/pull/306488		
+AHP: Active client changed	https://github.com/microsoft/vscode/issues/305316	connor4312	Done			
+AHP: Server tools changed	https://github.com/microsoft/vscode/issues/305312	roblourens	Done			
+AHP: Fetch turns (pagination)	https://github.com/microsoft/vscode/issues/305314	roblourens				p2
+AHP: Tool call result confirmation	https://github.com/microsoft/vscode/issues/305313	roblourens				p2
+AHP: Session options discovery	https://github.com/microsoft/vscode/issues/305324	roblourens	Done			
+AHP: Permission policies	https://github.com/microsoft/vscode/issues/305329	roblourens	Done			
+AHP: Cloud agent support	https://github.com/microsoft/vscode/issues/305333	roblourens				p2
+AHP: Customizations	https://github.com/microsoft/vscode/issues/305332	connor4312	Done	https://github.com/microsoft/vscode/pull/305861		
+AgentHost: Terminal tool confirmations	https://github.com/microsoft/vscode/issues/306996	roblourens	Done	https://github.com/microsoft/vscode/pull/306992		
+AHP: Session forking	https://github.com/microsoft/vscode/issues/305328	connor4312	Done	https://github.com/microsoft/vscode/pull/306968		
+AgentHost: bypass approvals/autopilot	https://github.com/microsoft/vscode/issues/309337	roblourens	Done			
+AgentHost: Reduce duplication in auto-approve picker	https://github.com/microsoft/vscode/issues/311118	roblourens	Done	https://github.com/microsoft/vscode/pull/311263		
+AgentHost: Reduce duplication between the local/remoteAgentHostSessionsProvider	https://github.com/microsoft/vscode/issues/311120	roblourens	Done			
+AgentHost: Question text is repeated in questions widget	https://github.com/microsoft/vscode/issues/311121	connor4312, roblourens	Done	https://github.com/microsoft/agent-host-protocol/pull/85, https://github.com/microsoft/vscode/pull/311286, https://github.com/microsoft/vscode/pull/312655		
+AgentHost: Agent bash commands go in user shell history	https://github.com/microsoft/vscode/issues/311245	connor4312, roblourens	Done	https://github.com/microsoft/vscode/pull/311251		
+AHP: "Permission request" appears twice in chat ui	https://github.com/microsoft/vscode/issues/311504	connor4312, roblourens	Done	https://github.com/microsoft/vscode/pull/312021		
+AgentHost: Duplicate terminals show up for agent's bash tools	https://github.com/microsoft/vscode/issues/311709	connor4312	Done	https://github.com/microsoft/vscode/pull/311786		
+AgentHost: Changes pane is out of sync, mixed up with Copilot Chat content	https://github.com/microsoft/vscode/issues/311710	connor4312, roblourens	Done			
+AgentHost: Issue with ! in shell command	https://github.com/microsoft/vscode/issues/312009	connor4312, meganrogge	Done	https://github.com/microsoft/vscode/pull/312035, https://github.com/microsoft/vscode/pull/316134		
+AgentHost: Drive TODOs UI	https://github.com/microsoft/vscode/issues/312053					p2
+Respect the user's preferred shell in agent host terminals	https://github.com/microsoft/vscode/issues/313160	anthonykim1	Done	https://github.com/microsoft/vscode/pull/313679		
+AgentHost: Support CLI plan widget	https://github.com/microsoft/vscode/issues/313419	roblourens				p1
+Copilot CLI with Agent Host should respect user shell from terminal profile when running shell commands 	https://github.com/microsoft/vscode/pull/313679	anthonykim1	Done			
+AgentHost: Terminal shows previous command output until done	https://github.com/microsoft/vscode/issues/313847	anthonykim1, connor4312				p1
+AHP: Show multiplier for models	https://github.com/microsoft/vscode/issues/313922	roblourens	Done	https://github.com/microsoft/vscode/pull/314026		
+AgentHost: Selection attachments drop selected text and range	https://github.com/microsoft/vscode/issues/314184	anthonykim1	Done	https://github.com/microsoft/vscode/pull/314245		
+Explore xterm/headless for Agent Host terminal state tracking	https://github.com/microsoft/vscode/issues/314189	anthonykim1	Done			p1
+Allow agent host copilot cli to use selection text and range 	https://github.com/microsoft/vscode/pull/314245	anthonykim1	Done			
+AgentHost: Sessions still show spinner in list even when complete	https://github.com/microsoft/vscode/issues/314276	roblourens	Done			
+AgentHost: Local sessions show "Local" in the list detail for some reason	https://github.com/microsoft/vscode/issues/314278	roblourens				p2
+AgentHost: Plan editing	https://github.com/microsoft/vscode/issues/314310	connor4312	Done			
+First class text selection fields to AHP attachments	https://github.com/microsoft/agent-host-protocol/pull/106	anthonykim1	Done			
+AgentHost: Queued messages not actually sent	https://github.com/microsoft/vscode/issues/314824	connor4312	Done	https://github.com/microsoft/vscode/pull/315130		
+Remove value from TextSelection	https://github.com/microsoft/agent-host-protocol/pull/107	anthonykim1	Done			
+AgentHost: Missing PR button and other github metadata	https://github.com/microsoft/vscode/issues/314811	roblourens	Done			
+No search provider registered for scheme: vscode-agent-host, waiting	https://github.com/microsoft/vscode/issues/314808	roblourens				p2
+AgentHost: Could not find pty 13 on pty host	https://github.com/microsoft/vscode/issues/314809	anthonykim1, connor4312	Done	https://github.com/microsoft/vscode/pull/316482		
+AgentHost: Remote worktree branches are not meaningful	https://github.com/microsoft/vscode/issues/314812	roblourens	Done			
+AgentHost: Remote-SSH should use same AH as SSH from agents window	https://github.com/microsoft/vscode/issues/314815	roblourens	Done			
+AgentHost: Async subagents/tasks not supported	https://github.com/microsoft/vscode/issues/314856	roblourens				p1
+AgentHost: Terminal tool calls with confirmation are shown twice	https://github.com/microsoft/vscode/issues/314858	anthonykim1, roblourens				p0
+AgentHost: Skills don't show plugin prefix	https://github.com/microsoft/vscode/issues/314867	aeschli, joshspicer, roblourens	Done	https://github.com/microsoft/vscode/pull/315241		
+AgentHost: Instructions context menu talks about plugins	https://github.com/microsoft/vscode/issues/314879	joshspicer	Done	https://github.com/microsoft/vscode/pull/315320		
+AgentHost: worktrees should be based on origin/main, not local main	https://github.com/microsoft/vscode/issues/314880	roblourens	Done	https://github.com/microsoft/vscode/pull/314861		
+AgentHost: Terminal opens vim then hangs	https://github.com/microsoft/vscode/issues/314889	anthonykim1	Done	https://github.com/microsoft/vscode/pull/316177		
+AHP: MCP server configuration	https://github.com/microsoft/vscode/issues/305331	connor4312	In Progress			p0
+AgentHost: comments in agents app don't work	https://github.com/microsoft/vscode/issues/315061	roblourens	Done	https://github.com/microsoft/vscode/pull/316894		p0
+AgentHost: Better experience for out of date agent hosts	https://github.com/microsoft/vscode/issues/316554	connor4312, roblourens	Done	https://github.com/microsoft/vscode/pull/318428		p0
+AgentHost: Stuck on client tool calls	https://github.com/microsoft/vscode/issues/315124	connor4312	Done			
+Support agent host image + blob attachments	https://github.com/microsoft/vscode/issues/315137	connor4312	Done	https://github.com/microsoft/vscode/pull/315311		
+AgentHost: reconnection issues with tunnels/ssh	https://github.com/microsoft/vscode/issues/315104	connor4312, roblourens	Done			
+AgentHost: Show credit usage info	https://github.com/microsoft/vscode/issues/315160	roblourens	Done	https://github.com/microsoft/vscode/pull/315159		
+AHP/Copilot in VS Code window missing pickers	https://github.com/microsoft/vscode/issues/315189	DonJayamanne	Done	https://github.com/microsoft/vscode/pull/314904		
+RFC: changesets	https://github.com/microsoft/agent-host-protocol/issues/92	connor4312, DonJayamanne	Done			p0
+AgentHost: Support tasks	https://github.com/microsoft/vscode/issues/312052	connor4312, roblourens	Done	https://github.com/microsoft/vscode/pull/317186		p0
+AgentHost: Tool confirmation from subagent is not shown to user	https://github.com/microsoft/vscode/issues/314827	connor4312	Done	https://github.com/microsoft/vscode/pull/315880		
+AgentHost: Tunnel sessions don't appear in list until I send a message	https://github.com/microsoft/vscode/issues/315059	connor4312, roblourens	Done	https://github.com/microsoft/vscode/pull/315897		
+AgentHost: Stuff breaks if I try to reopen a remote session before we have fully reconnected	https://github.com/microsoft/vscode/issues/315126	connor4312, roblourens	Done			
+AgentHost: Diffs missing after first message	https://github.com/microsoft/vscode/issues/315936	roblourens	Done	https://github.com/microsoft/vscode/pull/316088		
+AgentHost: Clicking remote management entry does nothing	https://github.com/microsoft/vscode/issues/315937	roblourens	Done	https://github.com/microsoft/vscode/pull/315939		
+AgentHost: keyboard-interactive auth not implemented	https://github.com/microsoft/vscode/issues/315588	roblourens	Done	https://github.com/microsoft/vscode/pull/315590		
+AgentHost: Didn't update for a few days	https://github.com/microsoft/vscode/issues/315587	connor4312	Done	https://github.com/microsoft/vscode/pull/315853		
+AHP/Copilot: improve tool display	https://github.com/microsoft/vscode/issues/315182	anthonykim1, rebornix	Done	https://github.com/microsoft/vscode/pull/316512		p1
+AgentHost: Show usage widget	https://github.com/microsoft/vscode/issues/316514	roblourens	Done	https://github.com/microsoft/vscode/pull/316798		p0
+AHP/Copilot: missing linkification	https://github.com/microsoft/vscode/issues/315183	DonJayamanne				p2
+Copilot CLI integration: support mermaid rendering	https://github.com/microsoft/vscode/issues/315185	mjbvz	Done			p2
+AHP/Copilot: builtin GH MCP server	https://github.com/microsoft/vscode/issues/315190	connor4312				p0
+AHP/Copilot: rich terminal UI integration	https://github.com/microsoft/vscode/issues/315191	anthonykim1				p2
+External CLI session discovery in AHP/Copilot in VS Code window	https://github.com/microsoft/vscode/issues/315192	DonJayamanne				p2
+AHP/Copilot attachments enablement	https://github.com/microsoft/vscode/issues/315193	anthonykim1	In Progress			p2
+Add agent host xterm/headless 	https://github.com/microsoft/vscode/pull/315407	anthonykim1	Done			
+AgentHost: apply_patch edits not rendered correctly	https://github.com/microsoft/vscode/issues/315581	roblourens	Done	https://github.com/microsoft/vscode/pull/315475		
+AgentHost: Terminals open in the source folder, not the worktree	https://github.com/microsoft/vscode/issues/315934	anthonykim1, connor4312	Done			
+Agent Host: Agent can't see images returned by Integrated Browser screenshots tool	https://github.com/microsoft/vscode/issues/315947	connor4312	Done	https://github.com/microsoft/vscode/pull/316753		
+AgentHost: Output channels pile up over reconnections	https://github.com/microsoft/vscode/issues/316050	roblourens				p2
+Normalize agent host terminal text input	https://github.com/microsoft/vscode/pull/316058	anthonykim1	Done			
+Enable bracketed paste mode for agent host terminal	https://github.com/microsoft/vscode/pull/316098	anthonykim1	Done			
+AgentHost: Multiline shell command not working in tool	https://github.com/microsoft/vscode/issues/312922	anthonykim1, connor4312	Done	https://github.com/microsoft/vscode/pull/316098		
+Prevent alt-buffer hang in agent host terminals	https://github.com/microsoft/vscode/pull/316177	anthonykim1	Done			
+AgentHost: Auto-approve picker and generic pickers in vscode	https://github.com/microsoft/vscode/issues/316179	roblourens	Done			
+Copilot CLI AH Chat Input in Empty VS Code window	https://github.com/microsoft/vscode/issues/316185	DonJayamanne				p2
+Improve ahp copilot cli tool display via matching tool names	https://github.com/microsoft/vscode/pull/316284	anthonykim1	Done			
+AgentHost: Port zsh terminal tool fixes to AH	https://github.com/microsoft/vscode/issues/316347	anthonykim1	Done	https://github.com/microsoft/vscode/pull/316359		
+Port zsh terminal fixes: zsh pitfalls with shell options and steering text	https://github.com/microsoft/vscode/pull/316359	anthonykim1	Done			
+Don't propagate custom pty title/icon updates to the pty host	https://github.com/microsoft/vscode/pull/316482	anthonykim1	Done			
+Clarify pty-host ownership boundaries for Agent Host custom PTYs	https://github.com/microsoft/vscode/issues/316486	anthonykim1				p1
+Agent host - Support WSL connections	https://github.com/microsoft/vscode/issues/307568	roblourens				p2
+Enable input/output UI for agent host tool calls	https://github.com/microsoft/vscode/pull/316512	anthonykim1	Done			
+Agents: Issues connecting to SSH-based agent host	https://github.com/microsoft/vscode/issues/316223	roblourens	Done			p0
+bypass approvals doesn't approve running playwright code	https://github.com/microsoft/vscode/issues/314149	connor4312, roblourens				p1
+agents: ssh ProxyCommand	https://github.com/microsoft/vscode/issues/313164	roblourens				p2
+AgentHost: Experimental labels in UI for remote AH	https://github.com/microsoft/vscode/issues/316655	roblourens	Done			p0
+AgentHost: subsessions	https://github.com/microsoft/vscode/issues/316670	roblourens				p2
+In Agents Window, the Claude picker doesn't show up over AHP in chat widget	https://github.com/microsoft/vscode/issues/316643	DonJayamanne, roblourens	Done			p0
+AgentHost: local tunnel sharing button is too wide	https://github.com/microsoft/vscode/issues/316799	roblourens	Done	https://github.com/microsoft/vscode/pull/316800		p1
+AgentHost: read_file hides paths for remote AH	https://github.com/microsoft/vscode/issues/316802	roblourens	Done	https://github.com/microsoft/vscode/pull/316804		p1
+AgentHost: Unnecessary tool details	https://github.com/microsoft/vscode/issues/316904	anthonykim1				p2
+Support Create PR Operations in Chagesets and Changes View of Agent Window	https://github.com/microsoft/vscode/issues/317113	DonJayamanne	In Progress	https://github.com/microsoft/vscode/pull/318256		
+Drive Chagesets dropdown in Agent Window based on Changesets in AHP	https://github.com/microsoft/vscode/issues/317115	lszomoru				
+Checkpoint support in Agent Window	https://github.com/microsoft/vscode/issues/317116	DonJayamanne	Done			
+Auto commit after each turn in Agent Host	https://github.com/microsoft/vscode/issues/317234					
+Bump Agent host Copilot CLI to 1.0.49	https://github.com/microsoft/vscode/pull/317241	anthonykim1	Done			
+Agent host - "Branch Changes" does not show the branch information	https://github.com/microsoft/vscode/issues/317038	DonJayamanne	Done	https://github.com/microsoft/vscode/pull/317704		p2
+AHP/Copilot in VS Code and Agent Window (Custom Agent Picker)	https://github.com/microsoft/vscode/issues/316169	DonJayamanne	Done			
+AgentHost: WSL and Dev Containers support	https://github.com/microsoft/vscode/issues/317380	roblourens				
+AgentHost: characters rendered incorrectly in htop	https://github.com/microsoft/vscode/issues/317423	anthonykim1				
+Smoke test for Copilot CLI via chat extension in editor window	https://github.com/microsoft/vscode/pull/317140	anthonykim1	Done			
+AgentHost: Chat titles generated by LLM	https://github.com/microsoft/vscode/issues/317448	roblourens				p1
+Weird terminal sizing when open in two clients	https://github.com/microsoft/vscode/issues/317451	anthonykim1				
+AgentHost: Opening AH chat session in vscode should open the same session	https://github.com/microsoft/vscode/issues/317453	roblourens				
+Hide open editors attachment for agent host sessions	https://github.com/microsoft/vscode/pull/317455	anthonykim1	Done			
+Agent host is spawning worktree terminal	https://github.com/microsoft/vscode/issues/317567	anthonykim1	Done	https://github.com/microsoft/vscode/pull/317581		
+Respect Folder for Agent Host Copilot CLI	https://github.com/microsoft/vscode/pull/317581	anthonykim1	Done			
+Experiment where worktree option lead to agents app suggestion	https://github.com/microsoft/vscode/issues/317634	anthonykim1, DonJayamanne				
+Terminal Tool output not displayed	https://github.com/microsoft/vscode/issues/317106	anthonykim1				
+Improve Agent Host shell integration and command detection parity	https://github.com/microsoft/vscode/issues/317789	anthonykim1				
+agent continuously analyzing code in loop	https://github.com/microsoft/vscode/issues/303870	roblourens	Done			
+Remote SSH in Agent Window missing key passphrase and IdentityAgent	https://github.com/microsoft/vscode/issues/317549	roblourens	Done	https://github.com/microsoft/vscode/pull/318244		
+File monitoring for dynamic updates of changesets	https://github.com/microsoft/vscode/issues/317922	DonJayamanne	Done	https://github.com/microsoft/vscode/pull/318284		
+AgentHost: issues with builtin SDK bash tool	https://github.com/microsoft/vscode/issues/318458	roblourens	In Progress			
+Support Commit Operations in Chagesets and Changes View of Agent Window	https://github.com/microsoft/vscode/issues/317921	DonJayamanne				
+Support Discard Operations in Chagesets and Changes View of Agent Window	https://github.com/microsoft/vscode/issues/317932	DonJayamanne				
+Support Sync Operations in Chagesets and Changes View of Agent Window	https://github.com/microsoft/vscode/issues/317933	DonJayamanne				
+All Changes - Changeset in Agent Host	https://github.com/microsoft/vscode/issues/317934	DonJayamanne				
+Support Merge Operations in Chagesets and Changes View of Agent Window	https://github.com/microsoft/vscode/issues/317937	DonJayamanne		https://github.com/microsoft/vscode/pull/317951		
+Agent Picker is not pre-selected when creating a new Agent Host session with specific Agent in Agent Window	https://github.com/microsoft/vscode/issues/317944	aeschli, DonJayamanne	In Progress	https://github.com/microsoft/vscode/pull/318506		
+AgentHost: Task tools not working well	https://github.com/microsoft/vscode/issues/318004	connor4312				
+Remove unnecessary mxc bin for copilot	https://github.com/microsoft/vscode/pull/317994	anthonykim1	Done			
+AgentHost: Support multi-root in vscode, or folder picker	https://github.com/microsoft/vscode/issues/318069	roblourens				p1
+creating a fork of an AHP chat will create duplicate session, and none get the `forked:` prefix	https://github.com/microsoft/vscode/issues/317839	connor4312, roblourens				
+AgentHost: "Install & Watch" runs on existing sessions	https://github.com/microsoft/vscode/issues/318241	connor4312				
+AgentHost: background terminal tasks not working	https://github.com/microsoft/vscode/issues/318250	roblourens				
+AgentHost: Restore Checkpoint doesn't hide removed requests	https://github.com/microsoft/vscode/issues/318251	connor4312				
+AgentHost: Steering messages aren't rendered	https://github.com/microsoft/vscode/issues/318265	connor4312	Done	https://github.com/microsoft/vscode/pull/318456		
+IAgentHostTerminalService and its implementation should live inside a terminalContrib	https://github.com/microsoft/vscode/issues/318159	anthonykim1				
+Agent host: support GitHub Enterprise (GHE) for Copilot auth	https://github.com/microsoft/vscode/issues/313396	connor4312				
+AgentHost: Can't open image file pills	https://github.com/microsoft/vscode/issues/318438	roblourens				
+AgentHost: most workspace skills are duplicated	https://github.com/microsoft/vscode/issues/318439	DonJayamanne				
+Agent host Copilot CLI) Support async shell tool experience	https://github.com/microsoft/vscode/issues/318505	anthonykim1	In Progress	https://github.com/microsoft/vscode/pull/318511		
+Agent Host Copilot CLI: Support async shell completion notifications	https://github.com/microsoft/vscode/pull/318511	anthonykim1	In Progress			
+Error: (sendFailed) Error: Request session.create failed with message: Model "copilotcli/gpt-5.4" is not available.	https://github.com/microsoft/vscode/issues/318401	roblourens				
+Add systemInitiatedLabel for async shell completions	https://github.com/microsoft/agent-host-protocol/pull/150	anthonykim1				
+agent host system message rendering issue	https://github.com/microsoft/vscode/issues/318601	anthonykim1, roblourens				
+AgentHost: Remote session stops updating after connection change	https://github.com/microsoft/vscode/issues/318604	roblourens				
+All tools: `Permission denied and could not request permission from user`	https://github.com/microsoft/vscode/issues/318674	roblourens				
